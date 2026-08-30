@@ -15,7 +15,7 @@ Backend Software Engineer passionate about building reliable systems, clean arch
     <img src="https://img.shields.io/badge/Telegram-@SadraIzady-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
 
-  <a href="https://www.linkedin.com/in/sadra-izady-7a290636a?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+  <a href="https://www.linkedin.com/in/sadra-izady">
     <img src="https://img.shields.io/badge/LinkedIn-sadra_izady-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
