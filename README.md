@@ -37,7 +37,7 @@ Backend Software Engineer passionate about building reliable systems, clean arch
 
 ### 🚀 Interests
 
-`Backend Development` • `Software Architecture` • `Distributed Systems` • `Android` • `DevOps` • `System Design` • `Networking`
+`Backend Development` • `Software Architecture` • `Distributed Systems` • `Android` • `DevOps` • `System Design` • `Networking` • `Red Team`
 
 ---
 
